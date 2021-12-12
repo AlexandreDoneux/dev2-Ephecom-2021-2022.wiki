@@ -1,4 +1,5 @@
-<h2>Bienvenue sur le projet du groupe 2TL1-1 pour le module chatbot multimédia pour EpheCom</h2>
+<h3>Explication du projet</h3>
+Bienvenue sur le projet du groupe 2TL1-1 pour le module chatbot multimédia pour EpheCom
 <h3>Fichiers du projets</h3>
 
 * [Voir le Cahier des Charges](https://github.com/Cuchulain2612/dev2-Ephecom-2021-2022/blob/main/Cahier%20des%20Charges.docx) <br>
