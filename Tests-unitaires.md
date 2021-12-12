@@ -8,4 +8,6 @@ Il y a eu vérification de la string ramenée par la class. Vu qu'aucun paramèt
 Il y a eu vérification de si un nombre, un booléen ou une string étaient passés, si ça enlevé bien les accents potentielles et que ça mettait bien tout en minuscule.
 <h2>Pour la commande Itiner</h2>
 Il a presque la même fonctinnalité que google maps et permet de faire l'estimation d'un trajet en temps et en distance. 
+<h2>Pour la commande news</h2>
+Il va vérifier si la code national avec 2 initial existe et va permettre à avoir l'accès aux plateformes pour les actualités du pays correspondant    
  
