@@ -9,5 +9,7 @@ Il y a eu vérification de si un nombre, un booléen ou une string étaient pass
 <h2>Pour la commande Itiner</h2>
 Il a presque la même fonctinnalité que google maps et permet de faire l'estimation d'un trajet en temps et en distance. 
 <h2>Pour la commande news</h2>
-Il va vérifier si la code national avec 2 initial existe et va permettre à avoir l'accès aux plateformes pour les actualités du pays correspondant    
+Il va vérifier si la code national avec 2 initial existe et va permettre à avoir l'accès aux plateformes pour les actualités du pays correspondant 
+<h2>Pour la commande help</h2>
+Vérification de l'affichage de l'aide pour deux commandes existantes, deux commandes existantes mais qui utilisent un .format() dans la création du texte. Vérification lors d'une commande étonnée. Ainsi que lorsqu'aucune commande est précisée. À ce moment toutes les aides seront affichées.   
  
