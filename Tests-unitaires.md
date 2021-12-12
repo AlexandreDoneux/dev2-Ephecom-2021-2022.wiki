@@ -1,4 +1,3 @@
-<h1>Tests unitaires</h1>
 <h2>Pour la commande Date</h2>
 Il y a eu vérification de l'affichage en français et en anglais pour une date donnée. Les cas d'erreur si un nombre ou une String était passés à la place d'un booléen ont aussi été testé.
 <h2>Pour la commande Time</h2>
