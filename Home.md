@@ -11,5 +11,5 @@ Nous nous réunissions tout les lundis à 15h, après l'heure de TP pour discute
 
 Des appels ont aussi eu lieu si l'un des membres du groupe avait eu des problèmes qu'il ne savait résoudre.
 
-<h3>Analyse réflexives</h3>
+<h3>Analyse réflexive</h3>
 Le tout fonctionnait plutôt bien et le travail a su être fait, à chaque fois, dans les temps. Aucune surcharge n'a été constatée.
